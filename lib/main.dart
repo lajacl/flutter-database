@@ -29,19 +29,31 @@ class MyHomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('sqflite')),
-      body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: <Widget>[
-            ElevatedButton(onPressed: _insert, child: const Text('insert')),
-            const SizedBox(height: 10),
-            ElevatedButton(onPressed: _query, child: const Text('query')),
-            const SizedBox(height: 10),
-            ElevatedButton(onPressed: _update, child: const Text('update')),
-            const SizedBox(height: 10),
-            ElevatedButton(onPressed: _delete, child: const Text('delete')),
-          ],
+      appBar: AppBar(
+        title: const Text('sqflite'),
+        backgroundColor: Colors.grey,
+      ),
+      body: Container(
+        decoration: BoxDecoration(
+          border: BoxBorder.all(color: Colors.grey, width: 10),
+          borderRadius: BorderRadiusGeometry.only(
+            bottomLeft: Radius.circular(50),
+            bottomRight: Radius.circular(50),
+          ),
+        ),
+        child: Center(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: <Widget>[
+              ElevatedButton(onPressed: _insert, child: const Text('insert')),
+              const SizedBox(height: 20),
+              ElevatedButton(onPressed: _query, child: const Text('query')),
+              const SizedBox(height: 20),
+              ElevatedButton(onPressed: _update, child: const Text('update')),
+              const SizedBox(height: 20),
+              ElevatedButton(onPressed: _delete, child: const Text('delete')),
+            ],
+          ),
         ),
       ),
     );
